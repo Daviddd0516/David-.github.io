@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>周大炜 | 个人作品集</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "PingFang SC", "Microsoft YaHei", sans-serif;
+            background: #fff;
+            color: #000;
+            line-height: 1.6;
+            letter-spacing: 0.02em;
+        }
+        
+        /* 头部 */
+        header {
+            padding: 80px 20px 60px;
+            text-align: center;
+            border-bottom: 1px solid #eee;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 300;
+            margin-bottom: 20px;
+            letter-spacing: 0.1em;
+        }
+        
+        .subtitle {
+            font-size: 1rem;
+            color: #666;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        /* 轮播区 */
+        .carousel-section {
+            padding: 60px 20px;
+            background: #fafafa;
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 1.2rem;
+            font-weight: 400;
+            margin-bottom: 40px;
+            color: #333;
+            letter-spacing: 0.05em;
+        }
+        
+        .carousel {
+            max-width: 1200px;
+            margin: 0 auto;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .carousel-track {
+            display: flex;
+            transition: transform 0.5s ease;
+        }
+        
+        .carousel-item {
+            min-width: 100%;
+            padding: 0 20px;
+            text-align: center;
+        }
+        
+        .carousel-item a {
+            display: block;
+            text-decoration: none;
+            color: inherit;
+        }
+        
+        .carousel-item img {
+            width: 100%;
+            max-width: 600px;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+            border: 1px solid #eee;
+        }
+        
+        .carousel-item h3 {
+            margin-top: 20px;
+            font-size: 1rem;
+            font-weight: 400;
+            color: #333;
+        }
+        
+        .carousel-nav {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 30px;
+        }
+        
+        .carousel-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #ddd;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        
+        .carousel-dot.active {
+            background: #000;
+        }
+        
+        /* 内容区块 */
+        section {
+            padding: 60px 20px;
+            max-width: 900px;
+            margin: 0 auto;
+            border-bottom: 1px solid #eee;
+        }
+        
+        section:last-of-type {
+            border-bottom: none;
+        }
+        
+        h2 {
+            font-size: 1.1rem;
+            font-weight: 500;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #eee;
+            letter-spacing: 0.05em;
+        }
+        
+        /* 作品列表 */
+        .work-list {
+            list-style: none;
+        }
+        
+        .work-list li {
+            padding: 15px 0;
+            border-bottom: 1px solid #f5f5f5;
+        }
+        
+        .work-list li:last-child {
+            border-bottom: none;
+        }
+        
+        .work-list a {
+            color: #000;
+            text-decoration: none;
+            font-size: 0.95rem;
+            display: block;
+            transition: opacity 0.2s;
+        }
+        
+        .work-list a:hover {
+            opacity: 0.6;
+        }
+        
+        .work-list .meta {
+            font-size: 0.8rem;
+            color: #999;
+            margin-top: 5px;
+        }
+        
+        .work-summary {
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            font-size: 0.9rem;
+            color: #666;
+        }
+        
+        /* 摄影网格 */
+        .photo-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        
+        @media (max-width: 600px) {
+            .photo-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        
+        .photo-grid img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            display: block;
+            filter: grayscale(100%);
+            transition: filter 0.3s;
+        }
+        
+        .photo-grid img:hover {
+            filter: grayscale(0%);
+        }
+        
+        /* 青海调研 */
+        .project-desc {
+            font-size: 0.95rem;
+            line-height: 1.8;
+            color: #444;
+        }
+        
+        /* 页脚 */
+        footer {
+            padding: 40px 20px;
+            text-align: center;
+            font-size: 0.8rem;
+            color: #999;
+            border-top: 1px solid #eee;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>周大炜</h1>
+    <p class="subtitle">您好，这里是周大炜的个人作品集，包括个人实习作品和课程作业。</p>
+</header>
+
+<!-- 短视频轮播 -->
+<div class="carousel-section">
+    <div class="section-title">精选短视频新闻</div>
+    <div class="carousel">
+        <div class="carousel-track" id="carouselTrack">
+            <div class="carousel-item">
+                <a href="https://v.douyin.com/_oksN5fSFHE/" target="_blank">
+                    <img src="covers/1.png" alt="谢尔巴科娃将亮相济南">
+                    <h3>谢尔巴科娃将亮相济南 · 花样滑冰联赛</h3>
+                </a>
+            </div>
+            <div class="carousel-item">
+                <a href="https://v.douyin.com/qwy-uRvMDss/" target="_blank">
+                    <img src="covers/2.png" alt="特种车辆与暴走团道路僵持">
+                    <h3>特种车辆与暴走团道路僵持</h3>
+                </a>
+            </div>
+            <div class="carousel-item">
+                <a href="https://v.douyin.com/NtfPLvr3szY/" target="_blank">
+                    <img src="covers/3.png" alt="阳江18岁男生真人CS坠楼">
+                    <h3>阳江18岁男生真人CS坠楼事件</h3>
+                </a>
+            </div>
+            <div class="carousel-item">
+                <a href="https://v.douyin.com/mKmBFfZ1pmw/" target="_blank">
+                    <img src="covers/4.png" alt="格尔木警方发布警情通报">
+                    <h3>格尔木警方发布"逼停摩托"警情通报</h3>
+                </a>
+            </div>
+            <div class="carousel-item">
+                <a href="https://v.douyin.com/XLZsKL_gXgg/" target="_blank">
+                    <img src="covers/5.png" alt="抱娃女士被梅花鹿踢倒">
+                    <h3>抱娃女士被梅花鹿踢倒 · 景区回应</h3>
+                </a>
+            </div>
+            <div class="carousel-item">
+                <a href="https://v.douyin.com/FvDbCIK4Gcc/" target="_blank">
+                    <img src="covers/6.png" alt="94岁抗战老兵杨秀英">
+                    <h3>94岁抗战老兵杨秀英的记忆</h3>
+                </a>
+            </div>
+            <div class="carousel-item">
+                <a href="https://v.douyin.com/uztiAVSulxA/" target="_blank">
+                    <img src="covers/7.png" alt="高铁上交警递暖心纸条">
+                    <h3>高铁上交警递暖心纸条</h3>
+                </a>
+            </div>
+            <div class="carousel-item">
+                <a href="https://v.douyin.com/Kq2LPkliJPw/" target="_blank">
+                    <img src="covers/8.png" alt="萨巴伦卡无缘温网决赛">
+                    <h3>萨巴伦卡无缘温网决赛</h3>
+                </a>
+            </div>
+        </div>
+        <div class="carousel-nav" id="carouselNav"></div>
+    </div>
+    <div style="text-align: center; margin-top: 30px; font-size: 0.85rem; color: #999;">
+        共 32 条短视频新闻作品，累计播放量 495万+
+    </div>
+</div>
+
+<!-- 人民网 -->
+<section>
+    <h2>图文新闻 · 人民网青海频道</h2>
+    <ul class="work-list">
+        <li>
+            <a href="https://qh.people.com.cn/n2/2026/0212/c378418-41501590.html" target="_blank">人民网青海报道 · 2026-02-12</a>
+        </li>
+        <li>
+            <a href="https://qh.people.com.cn/n2/2026/0210/c378418-41498818.html" target="_blank">人民网青海报道 · 2026-02-10</a>
+        </li>
+        <li>
+            <a href="https://qh.people.com.cn/n2/2026/0206/c378418-41495761.html" target="_blank">人民网青海报道 · 2026-02-06</a>
+        </li>
+        <li>
+            <a href="https://qh.people.com.cn/n2/2026/0203/c378418-41491896.html" target="_blank">人民网青海报道 · 2026-02-03</a>
+        </li>
+        <li>
+            <a href="https://qh.people.com.cn/n2/2026/0126/c378418-41483554.html" target="_blank">人民网青海报道 · 2026-01-26</a>
+        </li>
+    </ul>
+    <div class="work-summary">共 12 篇人民网青海频道报道</div>
+</section>
+
+<!-- 公众号 -->
+<section>
+    <h2>新媒体推文 · 山东大学校友办</h2>
+    <ul class="work-list">
+        <li>
+            <a href="https://mp.weixin.qq.com/s/RJvNyQO6jMbwhKQcoqG1sw" target="_blank">校友·归队｜@在济山大人，济南校友会等你加入！</a>
+            <div class="meta">山东大学校友会</div>
+        </li>
+        <li>
+            <a href="https://mp.weixin.qq.com/s/qES7Ehh5zJGRLl3NnAG3hw" target="_blank">她的三十年，换来无数家庭的"圆梦时刻"</a>
+            <div class="meta">山大人融媒体中心 · 人物专访</div>
+        </li>
+        <li>
+            <a href="https://mp.weixin.qq.com/s/XpprrDO5sRbd6XM7TQtghQ" target="_blank">向总书记当面汇报的质检人，是咱们山大人</a>
+            <div class="meta">山大人融媒体中心 · 人物专访</div>
+        </li>
+        <li>
+            <a href="https://mp.weixin.qq.com/s/h-w2w_JTuykfTtdLNxBcWw" target="_blank">山大人上央视！凭专业惊艳全网</a>
+            <div class="meta">山大人融媒体中心</div>
+        </li>
+    </ul>
+</section>
+
+<!-- 广播台 -->
+<section>
+    <h2>广播台节目</h2>
+    <ul class="work-list">
+        <li>
+            <a href="#">古今学人｜成大事者，必有大格局——汉高祖的逆袭之路</a>
+            <div class="meta">撰稿/播音：周大炜 · 历史文化节目</div>
+        </li>
+        <li>
+            <a href="#">风流品鉴｜青藏高原上的文化瑰宝——青海社火</a>
+            <div class="meta">撰稿/播音：周大炜 · 民俗文化专题</div>
+        </li>
+        <li>
+            <a href="#">风流品鉴｜线条流动中的东方美学</a>
+            <div class="meta">撰稿/播音：周大炜 · 中华纹样与《哪吒2》</div>
+        </li>
+        <li>
+            <a href="#">国学英语合作节目｜谷雨茶文化</a>
+            <div class="meta">撰稿/播音：周大炜/青柳彤 · 双语文化节目</div>
+        </li>
+    </ul>
+    <div class="work-summary">共 7 期广播台节目制作</div>
+</section>
+
+<!-- 课程作业 -->
+<section>
+    <h2>课程作业 · 视频创作</h2>
+    <ul class="work-list">
+        <li>
+            <a href="https://www.acfun.cn/v/ac49054341" target="_blank">督城隍庙的转身</a>
+            <div class="meta">AcFun · 城市人文短片</div>
+        </li>
+        <li>
+            <a href="https://www.acfun.cn/v/ac49052422" target="_blank">和山小路一起逛游山大路吧！</a>
+            <div class="meta">AcFun · 校园生活Vlog</div>
+        </li>
+        <li>
+            <a href="https://www.acfun.cn/v/ac49052195" target="_blank">"你的域名"</a>
+            <div class="meta">AcFun · 剧情短片（AI主题）</div>
+        </li>
+    </ul>
+</section>
+
+<!-- 摄影作品 -->
+<section>
+    <h2>个人摄影作品</h2>
+    <div class="photo-grid">
+        <img src="images/dsc06515.jpg" alt="夕阳湖畔" title="夕阳湖畔">
+        <img src="images/dsc06524.jpg" alt="春日梨花" title="春日梨花">
+        <img src="images/dsc06539.jpg" alt="秋日银杏" title="秋日银杏">
+        <img src="images/dsc06912.jpg" alt="湖畔古建筑" title="湖畔古建筑">
+        <img src="images/dsc09874.jpg" alt="打铁花" title="打铁花">
+        <img src="images/img_0455.jpg" alt="春日樱花" title="春日樱花">
+    </div>
+    <div class="work-summary" style="text-align: center;">共 18 张摄影作品</div>
+</section>
+
+<!-- 青海调研 -->
+<section>
+    <h2>青海影视资源调查</h2>
+    <div class="project-desc">
+        <p>参与"青海故事素材整理"阶段性成果项目，完成红色文化专题调研素材梳理。涵盖西路军革命遗迹、班玛红军沟、果洛和平解放纪念地、金银滩原子城、十世班禅大师故居等主题的故事整理与素材归类，为青海红色文化影像化提供内容支撑。</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 周大炜 · 个人作品集</p>
+</footer>
+
+<script>
+    // 轮播功能
+    const track = document.getElementById('carouselTrack');
+    const items = track.querySelectorAll('.carousel-item');
+    const nav = document.getElementById('carouselNav');
+    let current = 0;
+    
+    // 创建导航点
+    items.forEach((_, i) => {
+        const dot = document.createElement('div');
+        dot.className = 'carousel-dot' + (i === 0 ? ' active' : '');
+        dot.onclick = () => goTo(i);
+        nav.appendChild(dot);
+    });
+    
+    function goTo(index) {
+        current = index;
+        track.style.transform = `translateX(-${index * 100}%)`;
+        nav.querySelectorAll('.carousel-dot').forEach((d, i) => {
+            d.classList.toggle('active', i === index);
+        });
+    }
+    
+    // 自动轮播
+    setInterval(() => {
+        goTo((current + 1) % items.length);
+    }, 4000);
+</script>
+
+</body>
+</html>
