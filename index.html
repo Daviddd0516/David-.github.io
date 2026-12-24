@@ -26,99 +26,29 @@
             border-bottom: 1px solid #eee;
         }
         
-        h1 {
-            font-size: 2.5rem;
-            font-weight: 300;
-            margin-bottom: 20px;
+        .greeting {
+            font-size: 2rem;
+            margin-bottom: 15px;
             letter-spacing: 0.1em;
         }
         
-        .subtitle {
-            font-size: 1rem;
-            color: #666;
-            max-width: 600px;
-            margin: 0 auto;
-        }
-        
-        /* 轮播区 */
-        .carousel-section {
-            padding: 60px 20px;
-            background: #fafafa;
-        }
-        
-        .section-title {
-            text-align: center;
+        .intro {
             font-size: 1.2rem;
-            font-weight: 400;
-            margin-bottom: 40px;
             color: #333;
-            letter-spacing: 0.05em;
-        }
-        
-        .carousel {
-            max-width: 1200px;
-            margin: 0 auto;
-            position: relative;
-            overflow: hidden;
-        }
-        
-        .carousel-track {
-            display: flex;
-            transition: transform 0.5s ease;
-        }
-        
-        .carousel-item {
-            min-width: 100%;
-            padding: 0 20px;
-            text-align: center;
-        }
-        
-        .carousel-item a {
-            display: block;
-            text-decoration: none;
-            color: inherit;
-        }
-        
-        .carousel-item img {
-            width: 100%;
             max-width: 600px;
-            height: auto;
-            display: block;
             margin: 0 auto;
-            border: 1px solid #eee;
+            line-height: 1.8;
         }
         
-        .carousel-item h3 {
-            margin-top: 20px;
-            font-size: 1rem;
-            font-weight: 400;
-            color: #333;
-        }
-        
-        .carousel-nav {
-            display: flex;
-            justify-content: center;
-            gap: 10px;
-            margin-top: 30px;
-        }
-        
-        .carousel-dot {
-            width: 8px;
-            height: 8px;
-            border-radius: 50%;
-            background: #ddd;
-            cursor: pointer;
-            transition: background 0.3s;
-        }
-        
-        .carousel-dot.active {
-            background: #000;
+        .intro strong {
+            font-weight: 600;
+            font-size: 1.3em;
         }
         
         /* 内容区块 */
         section {
             padding: 60px 20px;
-            max-width: 900px;
+            max-width: 1000px;
             margin: 0 auto;
             border-bottom: 1px solid #eee;
         }
@@ -128,12 +58,134 @@
         }
         
         h2 {
-            font-size: 1.1rem;
+            font-size: 1.3rem;
             font-weight: 500;
-            margin-bottom: 30px;
+            margin-bottom: 40px;
             padding-bottom: 15px;
-            border-bottom: 1px solid #eee;
+            border-bottom: 2px solid #000;
             letter-spacing: 0.05em;
+        }
+        
+        /* 视频作品区 - 左右布局 */
+        .video-section {
+            background: #fafafa;
+            padding: 60px 20px;
+        }
+        
+        .video-section h2 {
+            text-align: center;
+            border-bottom: none;
+            font-size: 1.4rem;
+        }
+        
+        .video-note {
+            text-align: center;
+            font-size: 0.85rem;
+            color: #999;
+            margin: -20px 0 30px 0;
+        }
+        
+        .video-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .video-item {
+            display: flex;
+            gap: 30px;
+            margin-bottom: 40px;
+            background: #fff;
+            padding: 20px;
+            border: 1px solid #eee;
+        }
+        
+        .video-cover {
+            width: 300px;
+            flex-shrink: 0;
+        }
+        
+        .video-cover img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border: 1px solid #eee;
+        }
+        
+        .video-cover h3 {
+            margin-top: 10px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: #333;
+        }
+        
+        .video-data {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        
+        .data-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+        
+        .data-item {
+            text-align: center;
+            padding: 15px;
+            background: #f5f5f5;
+        }
+        
+        .data-label {
+            font-size: 0.8rem;
+            color: #666;
+            margin-bottom: 5px;
+        }
+        
+        .data-value {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: #000;
+        }
+        
+        .data-platform {
+            font-size: 0.75rem;
+            color: #999;
+            margin-top: 3px;
+        }
+        
+        .video-link {
+            margin-top: 15px;
+            text-align: right;
+        }
+        
+        .video-link a {
+            color: #000;
+            text-decoration: none;
+            border: 1px solid #000;
+            padding: 8px 20px;
+            font-size: 0.85rem;
+            transition: all 0.3s;
+        }
+        
+        .video-link a:hover {
+            background: #000;
+            color: #fff;
+        }
+        
+        .total-stats {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 30px;
+            border-top: 2px solid #000;
+        }
+        
+        .total-stats .big-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            display: inline-block;
+            margin: 0 10px;
         }
         
         /* 作品列表 */
@@ -142,8 +194,8 @@
         }
         
         .work-list li {
-            padding: 15px 0;
-            border-bottom: 1px solid #f5f5f5;
+            padding: 20px 0;
+            border-bottom: 1px solid #f0f0f0;
         }
         
         .work-list li:last-child {
@@ -153,7 +205,7 @@
         .work-list a {
             color: #000;
             text-decoration: none;
-            font-size: 0.95rem;
+            font-size: 1rem;
             display: block;
             transition: opacity 0.2s;
         }
@@ -163,25 +215,16 @@
         }
         
         .work-list .meta {
-            font-size: 0.8rem;
-            color: #999;
-            margin-top: 5px;
-        }
-        
-        .work-summary {
-            margin-top: 20px;
-            padding-top: 20px;
-            border-top: 1px solid #eee;
-            font-size: 0.9rem;
+            font-size: 0.85rem;
             color: #666;
+            margin-top: 5px;
         }
         
         /* 摄影网格 */
         .photo-grid {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
-            gap: 10px;
-            margin-bottom: 20px;
+            gap: 15px;
         }
         
         @media (max-width: 600px) {
@@ -192,7 +235,7 @@
         
         .photo-grid img {
             width: 100%;
-            height: 200px;
+            height: 220px;
             object-fit: cover;
             display: block;
             filter: grayscale(100%);
@@ -203,11 +246,36 @@
             filter: grayscale(0%);
         }
         
-        /* 青海调研 */
-        .project-desc {
-            font-size: 0.95rem;
-            line-height: 1.8;
-            color: #444;
+        /* 青海调研表格 */
+        .research-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            font-size: 0.9rem;
+        }
+        
+        .research-table th,
+        .research-table td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .research-table th {
+            background: #f5f5f5;
+            font-weight: 500;
+            border-bottom: 2px solid #000;
+        }
+        
+        .research-table tr:hover {
+            background: #fafafa;
+        }
+        
+        .research-desc {
+            margin-bottom: 30px;
+            padding: 20px;
+            background: #f9f9f9;
+            border-left: 3px solid #000;
         }
         
         /* 页脚 */
@@ -223,68 +291,323 @@
 <body>
 
 <header>
-    <h1>周大炜</h1>
-    <p class="subtitle">您好，这里是周大炜的个人作品集，包括个人实习作品和课程作业。</p>
+    <div class="greeting">您好！！</div>
+    <div class="intro">这里是 <strong>周大炜</strong> 的个人作品集，包括个人实习作品和课程作业。</div>
 </header>
 
-<!-- 短视频轮播 -->
-<div class="carousel-section">
-    <div class="section-title">精选短视频新闻</div>
-    <div class="carousel">
-        <div class="carousel-track" id="carouselTrack">
-            <div class="carousel-item">
+<!-- 短视频作品 -->
+<div class="video-section">
+    <h2>25年7月FM1058济南新闻广播实习作品</h2>
+    <div class="video-note">数据截至2025年8月5日</div>
+    
+    <div class="video-container">
+        <!-- 视频1 -->
+        <div class="video-item">
+            <div class="video-cover">
                 <a href="https://v.douyin.com/_oksN5fSFHE/" target="_blank">
                     <img src="covers/1.png" alt="谢尔巴科娃将亮相济南">
                     <h3>谢尔巴科娃将亮相济南 · 花样滑冰联赛</h3>
                 </a>
             </div>
-            <div class="carousel-item">
+            <div class="video-data">
+                <div class="data-grid">
+                    <div class="data-item">
+                        <div class="data-label">播放量</div>
+                        <div class="data-value">54.8万</div>
+                        <div class="data-platform">抖音40.8万+微信14万</div>
+                    </div>
+                    <div class="data-item">
+                        <div class="data-label">点赞量</div>
+                        <div class="data-value">5,348</div>
+                        <div class="data-platform">抖音4,559+微信789</div>
+                    </div>
+                    <div class="data-item">
+                        <div class="data-label">评论数</div>
+                        <div class="data-value">755</div>
+                        <div class="data-platform">抖音648+微信107</div>
+                    </div>
+                    <div class="data-item">
+                        <div class="data-label">转发量</div>
+                        <div class="data-value">4,013</div>
+                        <div class="data-platform">抖音3,083+微信930</div>
+                    </div>
+                </div>
+                <div class="video-link">
+                    <a href="https://v.douyin.com/_oksN5fSFHE/" target="_blank">查看视频 →</a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 视频2 -->
+        <div class="video-item">
+            <div class="video-cover">
                 <a href="https://v.douyin.com/qwy-uRvMDss/" target="_blank">
                     <img src="covers/2.png" alt="特种车辆与暴走团道路僵持">
                     <h3>特种车辆与暴走团道路僵持</h3>
                 </a>
             </div>
-            <div class="carousel-item">
+            <div class="video-data">
+                <div class="data-grid">
+                    <div class="data-item">
+                        <div class="data-label">播放量</div>
+                        <div class="data-value">169.5万</div>
+                        <div class="data-platform">抖音3万+微信166.5万</div>
+                    </div>
+                    <div class="data-item">
+                        <div class="data-label">点赞量</div>
+                        <div class="data-value">1,462</div>
+                        <div class="data-platform">抖音212+微信1,250</div>
+                    </div>
+                    <div class="data-item">
+                        <div class="data-label">评论数</div>
+                        <div class="data-value">3,105</div>
+                        <div class="data-platform">抖音98+微信3,007</div>
+                    </div>
+                    <div class="data-item">
+                        <div class="data-label">转发量</div>
+                        <div class="data-value">1,175</div>
+                        <div class="data-platform">抖音27+微信1,148</div>
+                    </div>
+                </div>
+                <div class="video-link">
+                    <a href="https://v.douyin.com/qwy-uRvMDss/" target="_blank">查看视频 →</a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 视频3 -->
+        <div class="video-item">
+            <div class="video-cover">
                 <a href="https://v.douyin.com/NtfPLvr3szY/" target="_blank">
                     <img src="covers/3.png" alt="阳江18岁男生真人CS坠楼">
-                    <h3>阳江18岁男生真人CS坠楼事件</h3>
+                    <h3>阳江18岁男生真人CS坠楼</h3>
                 </a>
             </div>
-            <div class="carousel-item">
+            <div class="video-data">
+                <div class="data-grid">
+                    <div class="data-item">
+                        <div class="data-label">播放量</div>
+                        <div class="data-value">53.8万</div>
+                        <div class="data-platform">抖音1.2万+微信52.6万</div>
+                    </div>
+                    <div class="data-item">
+                        <div class="data-label">点赞量</div>
+                        <div class="data-value">853</div>
+                        <div class="data-platform">抖音52+微信801</div>
+                    </div>
+                    <div class="data-item">
+                        <div class="data-label">评论数</div>
+                        <div class="data-value">237</div>
+                        <div class="data-platform">抖音2+微信235</div>
+                    </div>
+                    <div class="data-item">
+                        <div class="data-label">转发量</div>
+                        <div class="data-value">4,597</div>
+                        <div class="data-platform">抖音14+微信4,583</div>
+                    </div>
+                </div>
+                <div class="video-link">
+                    <a href="https://v.douyin.com/NtfPLvr3szY/" target="_blank">查看视频 →</a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 视频4 -->
+        <div class="video-item">
+            <div class="video-cover">
                 <a href="https://v.douyin.com/mKmBFfZ1pmw/" target="_blank">
                     <img src="covers/4.png" alt="格尔木警方发布警情通报">
                     <h3>格尔木警方发布"逼停摩托"警情通报</h3>
                 </a>
             </div>
-            <div class="carousel-item">
+            <div class="video-data">
+                <div class="data-grid">
+                    <div class="data-item">
+                        <div class="data-label">播放量</div>
+                        <div class="data-value">12.4万</div>
+                        <div class="data-platform">抖音7.8万+微信4.6万</div>
+                    </div>
+                    <div class="data-item">
+                        <div class="data-label">点赞量</div>
+                        <div class="data-value">318</div>
+                        <div class="data-platform">抖音264+微信54</div>
+                    </div>
+                    <div class="data-item">
+                        <div class="data-label">评论数</div>
+                        <div class="data-value">293</div>
+                        <div class="data-platform">抖音48+微信245</div>
+                    </div>
+                    <div class="data-item">
+                        <div class="data-label">转发量</div>
+                        <div class="data-value">44</div>
+                        <div class="data-platform">抖音17+微信27</div>
+                    </div>
+                </div>
+                <div class="video-link">
+                    <a href="https://v.douyin.com/mKmBFfZ1pmw/" target="_blank">查看视频 →</a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 视频5 -->
+        <div class="video-item">
+            <div class="video-cover">
                 <a href="https://v.douyin.com/XLZsKL_gXgg/" target="_blank">
                     <img src="covers/5.png" alt="抱娃女士被梅花鹿踢倒">
                     <h3>抱娃女士被梅花鹿踢倒 · 景区回应</h3>
                 </a>
             </div>
-            <div class="carousel-item">
+            <div class="video-data">
+                <div class="data-grid">
+                    <div class="data-item">
+                        <div class="data-label">播放量</div>
+                        <div class="data-value">4.5万</div>
+                        <div class="data-platform">抖音3.7万+微信0.8万</div>
+                    </div>
+                    <div class="data-item">
+                        <div class="data-label">点赞量</div>
+                        <div class="data-value">91</div>
+                        <div class="data-platform">抖音83+微信8</div>
+                    </div>
+                    <div class="data-item">
+                        <div class="data-label">评论数</div>
+                        <div class="data-value">8</div>
+                        <div class="data-platform">抖音6+微信2</div>
+                    </div>
+                    <div class="data-item">
+                        <div class="data-label">转发量</div>
+                        <div class="data-value">16</div>
+                        <div class="data-platform">抖音13+微信3</div>
+                    </div>
+                </div>
+                <div class="video-link">
+                    <a href="https://v.douyin.com/XLZsKL_gXgg/" target="_blank">查看视频 →</a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 视频6 -->
+        <div class="video-item">
+            <div class="video-cover">
                 <a href="https://v.douyin.com/FvDbCIK4Gcc/" target="_blank">
                     <img src="covers/6.png" alt="94岁抗战老兵杨秀英">
                     <h3>94岁抗战老兵杨秀英的记忆</h3>
                 </a>
             </div>
-            <div class="carousel-item">
+            <div class="video-data">
+                <div class="data-grid">
+                    <div class="data-item">
+                        <div class="data-label">播放量</div>
+                        <div class="data-value">5,699</div>
+                        <div class="data-platform">抖音3,008+微信2,691</div>
+                    </div>
+                    <div class="data-item">
+                        <div class="data-label">点赞量</div>
+                        <div class="data-value">34</div>
+                        <div class="data-platform">抖音19+微信15</div>
+                    </div>
+                    <div class="data-item">
+                        <div class="data-label">评论数</div>
+                        <div class="data-value">3</div>
+                        <div class="data-platform">抖音1+微信2</div>
+                    </div>
+                    <div class="data-item">
+                        <div class="data-label">转发量</div>
+                        <div class="data-value">2</div>
+                        <div class="data-platform">抖音1+微信1</div>
+                    </div>
+                </div>
+                <div class="video-link">
+                    <a href="https://v.douyin.com/FvDbCIK4Gcc/" target="_blank">查看视频 →</a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 视频7 -->
+        <div class="video-item">
+            <div class="video-cover">
                 <a href="https://v.douyin.com/uztiAVSulxA/" target="_blank">
                     <img src="covers/7.png" alt="高铁上交警递暖心纸条">
                     <h3>高铁上交警递暖心纸条</h3>
                 </a>
             </div>
-            <div class="carousel-item">
+            <div class="video-data">
+                <div class="data-grid">
+                    <div class="data-item">
+                        <div class="data-label">播放量</div>
+                        <div class="data-value">1.7万</div>
+                        <div class="data-platform">抖音9,076+微信8,046</div>
+                    </div>
+                    <div class="data-item">
+                        <div class="data-label">点赞量</div>
+                        <div class="data-value">81</div>
+                        <div class="data-platform">抖音69+微信12</div>
+                    </div>
+                    <div class="data-item">
+                        <div class="data-label">评论数</div>
+                        <div class="data-value">6</div>
+                        <div class="data-platform">抖音5+微信1</div>
+                    </div>
+                    <div class="data-item">
+                        <div class="data-label">转发量</div>
+                        <div class="data-value">5</div>
+                        <div class="data-platform">抖音0+微信5</div>
+                    </div>
+                </div>
+                <div class="video-link">
+                    <a href="https://v.douyin.com/uztiAVSulxA/" target="_blank">查看视频 →</a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 视频8 -->
+        <div class="video-item">
+            <div class="video-cover">
                 <a href="https://v.douyin.com/Kq2LPkliJPw/" target="_blank">
                     <img src="covers/8.png" alt="萨巴伦卡无缘温网决赛">
                     <h3>萨巴伦卡无缘温网决赛</h3>
                 </a>
             </div>
+            <div class="video-data">
+                <div class="data-grid">
+                    <div class="data-item">
+                        <div class="data-label">播放量</div>
+                        <div class="data-value">2.2万</div>
+                        <div class="data-platform">抖音1.9万+微信3,303</div>
+                    </div>
+                    <div class="data-item">
+                        <div class="data-label">点赞量</div>
+                        <div class="data-value">47</div>
+                        <div class="data-platform">抖音43+微信4</div>
+                    </div>
+                    <div class="data-item">
+                        <div class="data-label">评论数</div>
+                        <div class="data-value">6</div>
+                        <div class="data-platform">抖音6+微信0</div>
+                    </div>
+                    <div class="data-item">
+                        <div class="data-label">转发量</div>
+                        <div class="data-value">5</div>
+                        <div class="data-platform">抖音2+微信3</div>
+                    </div>
+                </div>
+                <div class="video-link">
+                    <a href="https://v.douyin.com/Kq2LPkliJPw/" target="_blank">查看视频 →</a>
+                </div>
+            </div>
         </div>
-        <div class="carousel-nav" id="carouselNav"></div>
-    </div>
-    <div style="text-align: center; margin-top: 30px; font-size: 0.85rem; color: #999;">
-        共 32 条短视频新闻作品，累计播放量 495万+
+        
+        <div class="total-stats">
+            <div style="font-size: 1rem; color: #666; margin-bottom: 15px;">实习期间总数据表现</div>
+            <div style="margin-bottom: 10px;">
+                累计播放量 <span class="big-number">495.6万</span> +
+                点赞 <span class="big-number">1.6万</span> +
+                评论 <span class="big-number">6,434</span>
+            </div>
+            <div style="font-size: 0.9rem; color: #999; margin-top: 20px;">
+                共 32 条短视频新闻作品 | 数据截至2025年8月5日
+            </div>
+        </div>
     </div>
 </div>
 
@@ -293,22 +616,29 @@
     <h2>图文新闻 · 人民网青海频道</h2>
     <ul class="work-list">
         <li>
-            <a href="https://qh.people.com.cn/n2/2026/0212/c378418-41501590.html" target="_blank">人民网青海报道 · 2026-02-12</a>
+            <a href="https://qh.people.com.cn/n2/2026/0212/c378418-41501590.html" target="_blank">青海频道新闻报道</a>
+            <div class="meta">2026-02-12 · 人民网青海频道</div>
         </li>
         <li>
-            <a href="https://qh.people.com.cn/n2/2026/0210/c378418-41498818.html" target="_blank">人民网青海报道 · 2026-02-10</a>
+            <a href="https://qh.people.com.cn/n2/2026/0210/c378418-41498818.html" target="_blank">青海频道新闻报道</a>
+            <div class="meta">2026-02-10 · 人民网青海频道</div>
         </li>
         <li>
-            <a href="https://qh.people.com.cn/n2/2026/0206/c378418-41495761.html" target="_blank">人民网青海报道 · 2026-02-06</a>
+            <a href="https://qh.people.com.cn/n2/2026/0206/c378418-41495761.html" target="_blank">青海频道新闻报道</a>
+            <div class="meta">2026-02-06 · 人民网青海频道</div>
         </li>
         <li>
-            <a href="https://qh.people.com.cn/n2/2026/0203/c378418-41491896.html" target="_blank">人民网青海报道 · 2026-02-03</a>
+            <a href="https://qh.people.com.cn/n2/2026/0203/c378418-41491896.html" target="_blank">青海频道新闻报道</a>
+            <div class="meta">2026-02-03 · 人民网青海频道</div>
         </li>
         <li>
-            <a href="https://qh.people.com.cn/n2/2026/0126/c378418-41483554.html" target="_blank">人民网青海报道 · 2026-01-26</a>
+            <a href="https://qh.people.com.cn/n2/2026/0126/c378418-41483554.html" target="_blank">青海频道新闻报道</a>
+            <div class="meta">2026-01-26 · 人民网青海频道</div>
         </li>
     </ul>
-    <div class="work-summary">共 12 篇人民网青海频道报道</div>
+    <div style="text-align: center; margin-top: 30px; font-size: 0.9rem; color: #666;">
+        共 12 篇人民网青海频道报道
+    </div>
 </section>
 
 <!-- 公众号 -->
@@ -355,7 +685,9 @@
             <div class="meta">撰稿/播音：周大炜/青柳彤 · 双语文化节目</div>
         </li>
     </ul>
-    <div class="work-summary">共 7 期广播台节目制作</div>
+    <div style="text-align: center; margin-top: 30px; font-size: 0.9rem; color: #666;">
+        共 7 期广播台节目制作
+    </div>
 </section>
 
 <!-- 课程作业 -->
@@ -388,49 +720,65 @@
         <img src="images/dsc09874.jpg" alt="打铁花" title="打铁花">
         <img src="images/img_0455.jpg" alt="春日樱花" title="春日樱花">
     </div>
-    <div class="work-summary" style="text-align: center;">共 18 张摄影作品</div>
 </section>
 
-<!-- 青海调研 -->
+<!-- 青海影视资源调查 -->
 <section>
-    <h2>青海影视资源调查</h2>
-    <div class="project-desc">
-        <p>参与"青海故事素材整理"阶段性成果项目，完成红色文化专题调研素材梳理。涵盖西路军革命遗迹、班玛红军沟、果洛和平解放纪念地、金银滩原子城、十世班禅大师故居等主题的故事整理与素材归类，为青海红色文化影像化提供内容支撑。</p>
+    <h2>青海影视资源调查 · 红色文化专题</h2>
+    
+    <div class="research-desc">
+        <p style="margin-bottom: 15px;"><strong>项目概述：</strong>参与"青海故事素材整理"阶段性成果项目，主要负责<strong>红色文化</strong>专题的素材梳理与故事挖掘。</p>
+        <p style="margin-bottom: 15px;">工作内容涵盖西路军革命遗迹、班玛红军沟、果洛和平解放纪念地、金银滩原子城、十世班禅大师故居等主题的故事整理与素材归类，为青海红色文化影像化提供内容支撑。</p>
+        <p>通过实地调研与文献梳理，累计整理红色文化故事素材 <strong>25 条</strong>，涵盖西路军历史、红军长征过青海、两弹一星基地建设等重大历史事件。</p>
     </div>
+    
+    <table class="research-table">
+        <thead>
+            <tr>
+                <th>主题类别</th>
+                <th>代表性内容</th>
+                <th>地区</th>
+                <th>时代背景</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>西路军革命遗迹</td>
+                <td>红光清真寺、红军小学、唤醒楼</td>
+                <td>循化撒拉族自治县</td>
+                <td>1939-1946</td>
+            </tr>
+            <tr>
+                <td>班玛红军沟</td>
+                <td>红军泉、红军桥、红军哨所、红军墓</td>
+                <td>果洛藏族自治州班玛县</td>
+                <td>1936</td>
+            </tr>
+            <tr>
+                <td>果洛和平解放</td>
+                <td>解放前夕筹备、风雪搬迁路、民族团结</td>
+                <td>果洛藏族自治州</td>
+                <td>1952-1955</td>
+            </tr>
+            <tr>
+                <td>金银滩-原子城</td>
+                <td>221厂建设、牧民搬迁、两弹研制</td>
+                <td>海北藏族自治州</td>
+                <td>1955-1964</td>
+            </tr>
+            <tr>
+                <td>十世班禅故居</td>
+                <td>返藏之路、民族团结、宗教与社会主义</td>
+                <td>循化县/塔尔寺</td>
+                <td>1949-1989</td>
+            </tr>
+        </tbody>
+    </table>
 </section>
 
 <footer>
     <p>© 2026 周大炜 · 个人作品集</p>
 </footer>
-
-<script>
-    // 轮播功能
-    const track = document.getElementById('carouselTrack');
-    const items = track.querySelectorAll('.carousel-item');
-    const nav = document.getElementById('carouselNav');
-    let current = 0;
-    
-    // 创建导航点
-    items.forEach((_, i) => {
-        const dot = document.createElement('div');
-        dot.className = 'carousel-dot' + (i === 0 ? ' active' : '');
-        dot.onclick = () => goTo(i);
-        nav.appendChild(dot);
-    });
-    
-    function goTo(index) {
-        current = index;
-        track.style.transform = `translateX(-${index * 100}%)`;
-        nav.querySelectorAll('.carousel-dot').forEach((d, i) => {
-            d.classList.toggle('active', i === index);
-        });
-    }
-    
-    // 自动轮播
-    setInterval(() => {
-        goTo((current + 1) % items.length);
-    }, 4000);
-</script>
 
 </body>
 </html>
